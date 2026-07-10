@@ -4,6 +4,8 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import AddPet from './components/AddPet'
+import SearchPet from './components/SearchPet'
+import DeletePet from './components/DeletePet'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,6 +13,8 @@ function App() {
   return (
     <>
       <AddPet/>
+      <SearchPet/>
+      <DeletePet/>
     </>
   )
 }
