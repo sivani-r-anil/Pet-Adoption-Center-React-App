@@ -6,6 +6,7 @@ import './App.css'
 import AddPet from './components/AddPet'
 import SearchPet from './components/SearchPet'
 import DeletePet from './components/DeletePet'
+import ViewPets from './components/ViewPets'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,6 +16,7 @@ function App() {
       <AddPet/>
       <SearchPet/>
       <DeletePet/>
+      <ViewPets/>
     </>
   )
 }
