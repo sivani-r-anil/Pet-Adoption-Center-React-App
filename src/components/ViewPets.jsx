@@ -25,6 +25,10 @@ const ViewPets = () => {
             <div className="container">
                 <div className="row">
                     <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+
+                        <h2 style={{ color: "#2E7D32", textAlign: "center", fontFamily: "cursive" }}>
+                            🐾 VIEW ALL PETS</h2>
+
                         <div className="row g-3">
                             {data.map(
                                 (value, index) => {
